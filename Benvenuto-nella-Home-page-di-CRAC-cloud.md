@@ -8,7 +8,7 @@
 * [4. Controllo 3T](https://github.com/ara-astronomia/crac-cloud/wiki/Controllo-3T)
 * [5. Alimentatore e Luci]()
 * [6. Stato Tende]()
-* [7. Stato di Crac]
+* [7. Stato di Crac]()
 * [8. Videocamere]()
 * [9. Rete Alimentazione UPS]()
 * [10. Dati Meteo]()
