@@ -1,1 +1,13 @@
 <img width="800" height="585" alt="Schermata del 2026-03-07 14-49-33" src="https://github.com/user-attachments/assets/00ff8a6e-2e96-4f5f-b458-24eae9bdbd0d" />
+
+***
+## _**INDICE**_
+* [1. Descrizione delle Sezioni](https://github.com/ara-astronomia/crac-client/wiki/1.-Descrizione-delle-Sezioni)
+* [2. Control 3T](https://github.com/ara-astronomia/crac-client/wiki/2.-Control-3T---Tetto-Tende-Telescopio)
+* [3. Alimentatore e Luci](https://github.com/ara-astronomia/crac-client/wiki/3.-Alimentatori-e-Luci)
+* [4. Stato Tende](https://github.com/ara-astronomia/crac-client/wiki/4.-Stato-Tende)
+* [5. Stato di Crac](https://github.com/ara-astronomia/crac-client/wiki/5.-Stato-di-CRaC)
+* [6. Videocamere](https://github.com/ara-astronomia/crac-client/wiki/6.-Video-Camere)
+* [7. Rete Alimentazione UPS](https://github.com/ara-astronomia/crac-client/wiki/7.-Stato-Rete-Alimentazione---UPS)
+* [8. Dati Meteo](https://github.com/ara-astronomia/crac-client/wiki/8.-Dati-Meteo)
+* [9. Procedura di operabilità](https://github.com/ara-astronomia/crac-client/wiki/9.-Procedura-di-operabilit%C3%A0)
