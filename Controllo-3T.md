@@ -39,7 +39,13 @@ Invia il telescopio alla posizione di parcheggio predefinita. Durante il movimen
 
 **Pulsante Flat**
 
-Invia il telescopio alla posizione predefinita per l'acquisizione dei flat field. Una volta raggiunta la posizione, lo stato di connessione mostrerà "Flatter". Il pulsante è abilitato solo quando il telescopio è connesso.
+Invia il telescopio alla posizione predefinita per l'acquisizione dei flat field e disattiva l'inseguimento siderale (untracking). La disattivazione dell'inseguimento ha lo scopo di mantenere il telescopio fisso sul pannello flat durante le operazioni di configurazione del software di acquisizione, evitando che il campo di vista si sposti dal pannello.
+
+Una volta raggiunta la posizione, lo stato di connessione mostrerà "Flatter".
+
+All'accensione del pannello flat tramite lo switch **Luce Flat**, il sistema riattiva automaticamente l'inseguimento siderale. In questo modo il telescopio si sposta lentamente sul pannello durante l'acquisizione, mediando le eventuali disomogeneità di illuminazione dovute a depositi di polvere o imperfezioni sulla superficie del pannello stesso.
+
+Il pulsante è abilitato solo quando il telescopio è connesso.
 
 ---
 
