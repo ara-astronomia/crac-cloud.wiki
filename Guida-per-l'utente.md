@@ -2,7 +2,7 @@
 
 ## Benvenuto
 
-Questa guida descrive l'utilizzo dell'interfaccia utente di **CRAC** (Control Remote Astronomical Center), il sistema di controllo remoto della cupola astronomica. CRAC consente di gestire in modo sicuro e coordinato il tetto scorrevole, le tende parascintille e il telescopio, monitorando in tempo reale le condizioni meteorologiche, lo stato degli alimentatori e dei gruppi di continuità
+Questa guida descrive l'utilizzo dell'interfaccia utente di **CRAC** (Control Remote Astronomical Center), il sistema di controllo remoto della cupola astronomica. CRAC consente di gestire in modo sicuro e coordinato il tetto scorrevole, le tende antivento/paraluce e il telescopio, monitorando in tempo reale le condizioni meteorologiche, lo stato degli alimentatori e dei gruppi di continuità
 
 ---
 
@@ -14,7 +14,7 @@ L'interfaccia è suddivisa in sei sezioni principali, disposte verticalmente nel
 
 **Controllo 3T** — Il pannello principale di controllo, suddiviso in tre aree: Tetto, Telescopio e Tende. Da qui è possibile eseguire tutte le operazioni di apertura, chiusura e gestione della sessione osservativa. Nella stessa sezione è presente il pannello **Alimentatori & Luci** per la gestione degli switch di alimentazione, del pannello flat e dell'illuminazione della cupola.
 
-**Stato Tende** — Mostra la rappresentazione grafica della posizione delle tende parascintille e le relative informazioni di altezza e stato.
+**Stato Tende** — Mostra la rappresentazione grafica della posizione delle tende antivento/paraluce e le relative informazioni di altezza e stato.
 
 **Stato Telescopio** — Mostra la mappa del campo inquadrato (immagine DSS), il grafico Airmass, le coordinate Alt/Az correnti e lo stato della connessione, dell'inseguimento e dello slew.
 
