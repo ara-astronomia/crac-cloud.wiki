@@ -51,7 +51,7 @@ Il pulsante è abilitato solo quando il telescopio è connesso.
 
 ## Tende
 
-Il pannello Tende consente di attivare o disattivare le tende parascintille.
+Il pannello Tende consente di attivare o disattivare le tende antivento/paraluce
 
 **Pulsante Attiva / Disattiva**
 
