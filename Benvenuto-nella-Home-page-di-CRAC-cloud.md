@@ -2,7 +2,7 @@
 
 ***
 ## _**INDICE**_
-* [1. Guida per l'utente](https://github.com/ara-astronomia/crac-cloud/wiki/1.-Guida-per-l'utente)
+* [1. Guida per l'utente](https://github.com/ara-astronomia/crac-cloud/wiki/Guida-per-l'utente)
 * [2. Control 3T](https://github.com/ara-astronomia/crac-client/wiki/2.-Control-3T---Tetto-Tende-Telescopio)
 * [3. Alimentatore e Luci](https://github.com/ara-astronomia/crac-client/wiki/3.-Alimentatori-e-Luci)
 * [4. Stato Tende](https://github.com/ara-astronomia/crac-client/wiki/4.-Stato-Tende)
