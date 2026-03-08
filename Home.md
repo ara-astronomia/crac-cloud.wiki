@@ -44,12 +44,12 @@ CRAC implementa una serie di interblocchi di sicurezza che impediscono operazion
 
 ***
 ## _**INDICE**_
-* [1. Sequenza operativa](https://github.com/ara-astronomia/crac-cloud/wiki/Sequenza-operativa)
-* [2. Barra di stato](https://github.com/ara-astronomia/crac-cloud/wiki/Barra-di-stato)
-* [3. Controllo 3T](https://github.com/ara-astronomia/crac-cloud/wiki/Controllo-3T)
-* [4. Alimentatore e Luci]()
-* [5. Stato Tende]()
-* [6. Stato di Crac]()
+* [1. Sequenza operativa](https://github.com/ara-astronomia/crac-cloud/wiki/01-%E2%80%90-Sequenza-operativa)
+* [2. Barra di stato](https://github.com/ara-astronomia/crac-cloud/wiki/02-%E2%80%90-Barra-di-stato)
+* [3. Controllo 3T](https://github.com/ara-astronomia/crac-cloud/wiki/03-%E2%80%90-Controllo-3T)
+* [4. Alimentatore e Luci](https://github.com/ara-astronomia/crac-cloud/wiki/04-%E2%80%90-Alimentatore-e-Luci)
+* [5. Stato Tende](https://github.com/ara-astronomia/crac-cloud/wiki/05-%E2%80%90-Stato-Tende)
+* [6. Stato Telescopio](https://github.com/ara-astronomia/crac-cloud/wiki/06-%E2%80%90-Stato--Telescopio)
 * [7. Videocamere]()
 * [8. Rete Alimentazione UPS]()
 * [9. Dati Meteo]()
