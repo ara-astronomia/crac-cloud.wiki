@@ -1,0 +1,1 @@
+Stato UPS - Tensione di rete
