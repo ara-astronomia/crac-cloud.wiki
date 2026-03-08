@@ -1,4 +1,4 @@
-# Benvenuto nella Home page di CRAC -Control Remote Astronomical Center-
+# Benvenuto nella Home page di CRAC -Control Remote Astronomical Center
 
 Questa guida descrive l'utilizzo dell'interfaccia utente di **CRAC** (Control Remote Astronomical Center), il sistema di controllo remoto della cupola astronomica dell'Osservatorio Virginio Cesarini di Frasso Sabino. 
 
