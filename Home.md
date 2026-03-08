@@ -51,6 +51,5 @@ CRAC implementa una serie di interblocchi di sicurezza che impediscono operazion
 * [5. Stato Tende](https://github.com/ara-astronomia/crac-cloud/wiki/05-%E2%80%90-Stato-Tende)
 * [6. Stato Telescopio](https://github.com/ara-astronomia/crac-cloud/wiki/06-%E2%80%90-Stato--Telescopio)
 * [7. Stato UPS-Tensione di rete](https://github.com/ara-astronomia/crac-cloud/wiki/07-%E2%80%90-Stato-UPS-%E2%80%90-Tensione-di-rete)
-* [8. Rete Alimentazione UPS]()
-* [9. Dati Meteo]()
+* [8. Dati Meteo](https://github.com/ara-astronomia/crac-cloud/wiki/08-%E2%80%90-Dati-Meteo)
 
