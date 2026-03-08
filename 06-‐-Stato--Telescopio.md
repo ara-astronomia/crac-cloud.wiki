@@ -1,1 +1,1 @@
-stato telescopio
+under construction
