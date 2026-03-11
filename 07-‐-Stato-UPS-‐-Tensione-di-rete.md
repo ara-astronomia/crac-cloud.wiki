@@ -1,6 +1,9 @@
 <html><head></head><body><h1>Stato Alimentazione - UPS</h1>
 <h2>Descrizione</h2>
 <p>La sezione Stato Alimentazione monitora in tempo reale lo stato dei gruppi di continuità (UPS) installati nell'osservatorio. Sono presenti due UPS distinti, uno per la <strong>Cupola</strong> e uno per la <strong>Sala Controllo</strong>, ciascuno monitorato in modo indipendente.</p>
+<img width="1093" height="129" alt="CRAC_Cloud_Stato_Alimentazione-UPS" src="https://github.com/user-attachments/assets/65840cab-ddf2-4d8b-a6e0-2c1af0830032" />
+
+
 <hr>
 <h2>Informazioni visualizzate</h2>
 <p>Per ciascun UPS sono visualizzate due informazioni:</p>
