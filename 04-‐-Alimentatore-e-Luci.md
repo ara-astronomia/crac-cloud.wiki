@@ -2,8 +2,9 @@
 
 ## Alimentatori & Luci
 
-Il pannello Alimentatori & Luci è posizionato nella parte destra del Controllo 3T e consente la gestione dell'alimentazione e dell'illuminazione.
 <img width="567" height="91" alt="CRAC_Cloud_Stato_Alimentori_Luci" src="https://github.com/user-attachments/assets/b39138cc-03ed-4c81-a43d-9ac0f173d9ea" />
+
+Il pannello Alimentatori & Luci è posizionato nella parte destra del Controllo 3T e consente la gestione dell'alimentazione e dell'illuminazione.
 
 **Switch Telescopio**
 
