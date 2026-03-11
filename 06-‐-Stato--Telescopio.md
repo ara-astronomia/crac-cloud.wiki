@@ -16,8 +16,9 @@ La mappa viene aggiornata automaticamente ogni volta che il telescopio viene pun
 
 In alcune condizioni particolari, al posto della mappa del campo viene visualizzata un'immagine fissa:
 
-- **Telescopio in posizione di Park** — viene visualizzata un'immagine della posizione di parcheggio
-- **Telescopio in posizione di Flat** — viene visualizzata una fotografia del pannello flat
+- **Telescopio in posizione di Park** — viene visualizzata un'immagine della posizione di parcheggio  (Immagine de aggiungere)
+
+- **Telescopio in posizione di Flat** — viene visualizzata una fotografia del pannello flat (Immagine de aggiungere)
 
 ---
 
