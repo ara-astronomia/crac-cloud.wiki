@@ -4,6 +4,8 @@
 
 La barra di stato è posizionata in cima all'interfaccia e fornisce un riscontro immediato sullo stato generale del sistema. È sempre visibile indipendentemente dalla posizione nella pagina.
 
+<img width="1169" height="47" alt="CRAC_Cloud_Barra_di_Stato" src="https://github.com/user-attachments/assets/3c17f7d4-fd25-498d-82a0-84352ff0b411" />
+
 ---
 
 ## Messaggi
