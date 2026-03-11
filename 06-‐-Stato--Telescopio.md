@@ -4,6 +4,8 @@
 
 La sezione Stato Telescopio fornisce informazioni dettagliate sulla posizione e sullo stato operativo della montatura, ed include la visualizzazione della mappa del campo inquadrato e del grafico Airmass.
 
+<img width="752" height="353" alt="CRAC_Cloud_Stato_Telescopio" src="https://github.com/user-attachments/assets/009b3e97-68d9-4123-b3e1-7fea2b7224a6" />
+
 ---
 
 ## Mappa del campo inquadrato
