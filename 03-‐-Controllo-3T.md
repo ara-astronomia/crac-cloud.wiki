@@ -4,7 +4,7 @@
 
 Il pannello Controllo 3T è la sezione principale dell'interfaccia e raggruppa i controlli per le componenti meccaniche dell'osservatorio: **Tetto**, **Telescopio**, **Specchio** e **Tende**. È suddiviso in due aree: la sezione di controllo meccanico a sinistra e il pannello Alimentatori & Luci a destra.
 
-<img width="583" height="77" alt="CRAC_Cloud_Stato_Controllo_3T" src="https://github.com/user-attachments/assets/14dc538c-51cc-4c62-bf15-ab0b0aeb4047" />
+<img width="711" alt="CRAC_Cloud_Controllo_3T" src="immagini/CRAC_Cloud_Controllo_3T.png" />
 
 ---
 

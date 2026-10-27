@@ -4,6 +4,8 @@
 
 La barra di stato è posizionata in cima all'interfaccia e fornisce un riscontro immediato sullo stato generale del sistema. È sempre visibile indipendentemente dalla posizione nella pagina. È il pannello **Stato di CRaC**: un avviso per componente, con lo storico degli avvisi della sessione e i dettagli della chiusura d'emergenza.
 
+<img width="1384" alt="CRAC_Cloud_Stato_di_CRaC" src="immagini/CRAC_Cloud_Stato_di_CRaC.png" />
+
 ---
 
 ## Messaggi
@@ -13,6 +15,8 @@ In condizioni normali il pannello visualizza il messaggio:
 > **Nessun errore riscontrato**
 
 In caso di anomalie o errori rilevati dal sistema, l'etichetta conta gli avvisi attivi («1 avviso attivo», «N avvisi attivi») e sotto l'elenco riporta un avviso per componente, in forma «orario - Componente: descrizione». La severità è evidenziata dal colore: rosso per gli errori, giallo per le condizioni di pericolo, azzurro per le informazioni.
+
+<img width="1384" alt="CRAC_Cloud_Stato_di_CRaC_avviso" src="immagini/CRAC_Cloud_Stato_di_CRaC_avviso.png" />
 
 Un avviso che si ripete non genera nuove righe: accanto al messaggio compare il conteggio delle occorrenze con l'orario dell'ultima. Il riquadro **Storico avvisi**, richiudibile, conserva tutti gli avvisi della sessione con l'orario di inizio e di fine («rientrato alle HH:MM:SS», oppure «in corso»).
 

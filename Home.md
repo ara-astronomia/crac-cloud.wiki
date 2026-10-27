@@ -7,7 +7,7 @@ CRAC consente di gestire in modo sicuro e coordinato il tetto scorrevole, le ten
 ---
 ## Panoramica dell'interfaccia
 
-<img width="1095" height="889" alt="image" src="https://github.com/user-attachments/assets/e9d86806-6531-4bd2-b7d1-b27c9794ab8d" />
+<img width="1432" alt="CRAC_Cloud_Panoramica" src="immagini/CRAC_Cloud_Panoramica.png" />
 
 L'interfaccia è suddivisa in sei sezioni principali, disposte verticalmente nella pagina:
 
