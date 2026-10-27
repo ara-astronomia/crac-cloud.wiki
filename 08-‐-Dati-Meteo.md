@@ -14,7 +14,7 @@ In cima alla sezione è riportato un indicatore testuale delle condizioni meteor
 
 - **Condizioni Meteo Adeguate** — le condizioni sono idonee per l'osservazione
 - **Attenzione: Condizioni Meteo in Peggioramento** — uno o più parametri si avvicinano alle soglie di attenzione
-- **PERICOLO: Condizioni Meteo Critiche** — uno o più parametri hanno superato la soglia critica. Il sistema avvierà automaticamente la procedura di emergenza
+- **PERICOLO: Condizioni Meteo Critiche** — uno o più parametri hanno superato la soglia critica. Il sistema avvia automaticamente la procedura di emergenza
 - **Condizioni Meteo Non Conosciute** — la stazione meteo non è raggiungibile o i dati non sono disponibili
 
 ---
@@ -47,4 +47,4 @@ In cima alla sezione è riportata la tendenza barometrica delle ultime 3 ore, es
 
 ## Stazione meteo non disponibile
 
-In caso di mancata disponibilità dei dati dalla stazione meteo, il sistema tratta la condizione come **Condizioni Meteo Non Conosciute**. Per ragioni di sicurezza, in questa condizione le operazioni di apertura del tetto potrebbero essere limitate. Si raccomanda di non avviare sessioni osservative in assenza di dati meteorologici affidabili.
+In caso di mancata disponibilità dei dati dalla stazione meteo, il sistema tratta la condizione come **Condizioni Meteo Non Conosciute**. Per ragioni di sicurezza, in questa condizione l'apertura del tetto e delle tende è rifiutata; se il tetto è aperto e i dati non tornano entro il tempo concesso (5 minuti), la chiusura d'emergenza parte da sola. Si raccomanda di non avviare sessioni osservative in assenza di dati meteorologici affidabili.

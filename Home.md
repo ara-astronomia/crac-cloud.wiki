@@ -11,9 +11,9 @@ CRAC consente di gestire in modo sicuro e coordinato il tetto scorrevole, le ten
 
 L'interfaccia è suddivisa in sei sezioni principali, disposte verticalmente nella pagina:
 
-**Barra di stato** — Posizionata in cima alla pagina, riporta in tempo reale eventuali errori o anomalie rilevati dal sistema. In condizioni normali visualizza il messaggio "Nessun Errore Riscontrato".
+**Barra di stato** — In cima alla pagina, il pannello **Stato di CRaC** riepiloga gli avvisi attivi sui componenti: un avviso per componente con severità e conteggio delle occorrenze, lo storico con orario di inizio e fine, e i dettagli della chiusura d'emergenza. In condizioni normali visualizza «Nessun errore riscontrato».
 
-**Controllo 3T** — Il pannello principale di controllo, suddiviso in tre aree: Tetto, Telescopio e Tende. Da qui è possibile eseguire tutte le operazioni di apertura, chiusura e gestione della sessione osservativa. Nella stessa sezione è presente il pannello **Alimentatori & Luci** per la gestione degli switch di alimentazione, del pannello flat e dell'illuminazione della cupola.
+**Controllo 3T** — Il pannello principale di controllo, suddiviso in quattro aree: Tetto, Telescopio, Specchio e Tende. Da qui è possibile eseguire tutte le operazioni di apertura, chiusura e gestione della sessione osservativa. Nella stessa sezione è presente il pannello **Alimentatori & Luci** per la gestione degli switch di alimentazione, del pannello flat e dell'illuminazione della cupola.
 
 **Stato Tende** — Mostra la rappresentazione grafica della posizione delle tende antivento/paraluce e le relative informazioni di altezza e stato.
 
@@ -30,11 +30,12 @@ L'interfaccia è suddivisa in sei sezioni principali, disposte verticalmente nel
 L'interfaccia si aggiorna automaticamente senza necessità di ricaricare la pagina. Ogni sezione ha una frequenza di aggiornamento ottimizzata in base alla natura dei dati:
 
 - **Telescopio** — ogni secondo
-- **Tetto, Tende, Pulsanti** — ogni 3 secondi
+- **Tetto, Tende, Pulsanti, Copertura specchio** — ogni 3 secondi
 - **UPS** — ogni 30 secondi
 - **Meteo** — ogni 60 secondi
 - **Grafico Airmass** — ogni 30 secondi
-- **Mappa del campo** — solo quando le coordinate del telescopio cambiano significativamente. 
+- **Valore numerico di Airmass** — ogni 5 secondi
+- **Mappa del campo** — solo quando le coordinate del telescopio cambiano significativamente.
 
 ---
 

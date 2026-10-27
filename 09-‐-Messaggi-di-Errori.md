@@ -6,13 +6,31 @@ Questa sezione raccoglie i principali messaggi di errore e di avviso che possono
 
 ---
 
-## Barra di stato
+## Pannello «Stato di CRaC»
 
-**Nessun Errore Riscontrato**
-Condizione normale, il sistema funziona correttamente.
+L'etichetta di riepilogo mostra **«Nessun errore riscontrato**» in condizione normale, altrimenti **«N avvisi attivi»**. Ogni avviso è in forma «Componente: descrizione», con severità e conteggio delle occorrenze. I guasti dei singoli componenti (tetto, telescopio, tende) arrivano qui con il nome del componente davanti; le voci specifiche del pannello sono elencate di seguito.
 
 **Errore di connessione al server**
-L'interfaccia non riesce a comunicare con il server di controllo. Verificare che il server sia in esecuzione e che la connessione di rete sia attiva. Ricaricare la pagina dopo aver ripristinato la connessione.
+L'interfaccia non riesce a comunicare con il server di controllo. I valori a schermo sono fermi. Verificare che il server sia in esecuzione e che la connessione di rete sia attiva. Ricaricare la pagina dopo aver ripristinato la connessione.
+
+**UPS in condizione critica**
+Un UPS è in condizione critica (carica sotto soglia, stato critico o corrente di uscita pericolosa). La chiusura d'emergenza parte da sola: non serve alcun intervento, monitorare l'avanzamento.
+
+**UPS non leggibile o con dati mancanti**
+Un UPS non risponde o i suoi dati sono incompleti. Oltre il tempo concesso con il tetto aperto la chiusura d'emergenza parte da sola; finché lo stato non è noto, l'apertura di tetto e tende è rifiutata. Entrambi gli UPS devono essere leggibili e in stato normale perché i comandi tornino disponibili.
+
+**Chiusura d'emergenza bloccata**
+Il tetto andrebbe chiuso per una condizione critica (meteo, UPS, dati non disponibili), ma la sequenza non può completare. L'avviso dice il motivo e l'azione possibile:
+
+- posizione del telescopio sconosciuta — collegare il telescopio
+- park non raggiunto — portare il telescopio in park a mano
+- tende non disattivate — abbassare le tende a mano
+- tetto non chiuso o errore interno — verificare il sistema
+
+L'azione indicata va eseguita in loco, scavalcando CRAC; dopo l'intervento crac riprende da solo.
+
+**Chiusura d'emergenza completata**
+La chiusura è terminata e il tetto rimane chiuso finché la condizione critica (meteo o UPS) non termina. Avviso informativo: nessun intervento richiesto.
 
 ---
 
@@ -50,10 +68,10 @@ Il valore di Airmass supera la soglia di 4, corrispondente ad un'altitudine molt
 ## Dati Meteo
 
 **Condizioni Meteo Non Conosciute**
-La stazione meteo non è raggiungibile o i dati ricevuti non sono validi. Verificare il funzionamento della stazione meteo e la connessione di rete. Non avviare sessioni osservative in assenza di dati meteorologici affidabili.
+La stazione meteo non è raggiungibile o i dati ricevuti non sono validi. Verificare il funzionamento della stazione meteo e la connessione di rete. Con il tetto aperto, oltre il tempo concesso questa condizione fa partire la chiusura d'emergenza; finché i dati non tornano, l'apertura di tetto e tende è rifiutata.
 
 **PERICOLO: Condizioni Meteo Critiche**
-Uno o più parametri meteorologici hanno superato la soglia critica. Il sistema avvierà automaticamente la procedura di emergenza. Non è necessario alcun intervento da parte dell'operatore — monitorare la barra di stato per seguire l'avanzamento della procedura.
+Uno o più parametri meteorologici hanno superato la soglia critica. Il sistema avvia automaticamente la procedura di emergenza. Non è necessario alcun intervento da parte dell'operatore — monitorare il pannello «Stato di CRaC» per seguire l'avanzamento della procedura.
 
 ---
 

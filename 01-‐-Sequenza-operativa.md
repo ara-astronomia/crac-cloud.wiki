@@ -59,16 +59,17 @@ Disattivare lo switch **Telescopio** nel pannello Alimentatori & Luci.
 CRaC impedisce automaticamente le seguenti operazioni non consentite:
 
 - Il tetto non può essere chiuso se le tende sono attive
-- Il tetto non può essere chiuso se il telescopio non è in posizione di parcheggio o se la sua altezza non p inferire al valore di sicurezza preimpostato pari a 10°
+- Il tetto non può essere chiuso se il telescopio non è in una posizione sicura: parcheggio, flat, oppure altezza inferiore al valore di sicurezza preimpostato pari a 10°
 - Le tende non possono essere attivate se il tetto è chiuso
 - Le tende non possono essere attivate se il telescopio non è connesso
-- In caso di condizioni meteorologiche critiche, il sistema avvia automaticamente la procedura di emergenza: parcheggio del telescopio, abbassamento delle tende e chiusura del tetto
+- L'apertura del tetto e il movimento delle tende che la seguirebbe sono rifiutati quando le condizioni esterne sono pericolose: meteo critico o non leggibile, UPS in condizione critica o non leggibile. Chiudere è invece sempre permesso
+- In caso di condizioni critiche (meteo o UPS), il sistema avvia automaticamente la procedura di emergenza: parcheggio del telescopio, abbassamento delle tende e chiusura del tetto
 
 ---
 
 ## Procedura di emergenza automatica
 
-In caso di rilevamento di condizioni meteorologiche pericolose (vento eccessivo, pioggia, umidità critica) o di tensione di batteria UPS insufficiente, CRAC avvia automaticamente la seguente sequenza di emergenza:
+In caso di rilevamento di condizioni pericolose — meteo critico (vento eccessivo, pioggia, umidità critica) o UPS in condizione critica (carica sotto soglia, lunga permanenza a batteria, stato non leggibile da troppo tempo con tetto aperto) — CRAC avvia automaticamente la seguente sequenza di emergenza:
 
 1. Parcheggio del telescopio
 2. Attesa del completamento del parcheggio
@@ -76,4 +77,6 @@ In caso di rilevamento di condizioni meteorologiche pericolose (vento eccessivo,
 4. Chiusura del tetto
 5. Spegnimento dell'alimentazione del telescopio
 
-Durante la procedura di emergenza automatica la barra di stato in cima alla pagina segnalerà l'anomalia rilevata. Non è necessario alcun intervento da parte dell'operatore.
+Durante la procedura il pannello **Stato di CRaC** in cima alla pagina segnala l'anomalia con i dettagli. Non è necessario alcun intervento da parte dell'operatore.
+
+Se la sequenza non può completare, l'avviso «chiusura d'emergenza bloccata» indica il motivo e l'azione possibile (per esempio abbassare le tende a mano, collegare il telescopio, portare il telescopio in park a mano): l'azione va eseguita in loco, scavalcando CRAC, che poi riprende da solo. Al termine della chiusura il tetto resta chiuso finché la condizione critica non termina. I singoli messaggi sono descritti nella sezione [Messaggi di errore](https://github.com/ara-astronomia/crac-cloud/wiki/09-%E2%80%90-Messaggi-di-Errori).

@@ -2,7 +2,7 @@
 
 ## Descrizione
 
-Il pannello Controllo 3T è la sezione principale dell'interfaccia e raggruppa i controlli per le tre componenti meccaniche dell'osservatorio: **Tetto**, **Telescopio** e **Tende**. È suddiviso in due aree: la sezione di controllo meccanico a sinistra e il pannello Alimentatori & Luci a destra.
+Il pannello Controllo 3T è la sezione principale dell'interfaccia e raggruppa i controlli per le componenti meccaniche dell'osservatorio: **Tetto**, **Telescopio**, **Specchio** e **Tende**. È suddiviso in due aree: la sezione di controllo meccanico a sinistra e il pannello Alimentatori & Luci a destra.
 
 <img width="583" height="77" alt="CRAC_Cloud_Stato_Controllo_3T" src="https://github.com/user-attachments/assets/14dc538c-51cc-4c62-bf15-ab0b0aeb4047" />
 
@@ -51,6 +51,16 @@ Il pulsante è abilitato solo quando il telescopio è connesso.
 
 ---
 
+## Specchio
+
+Il pannello Specchio controlla la copertura dello specchio del telescopio.
+
+**Pulsante Apri / Chiudi**
+
+Il pulsante apre e chiude la copertura dello specchio e ne mostra lo stato; l'azione successiva è quella opposta allo stato corrente. Il pulsante è disabilitato quando l'alimentazione del telescopio (switch **Telescopio**) è spenta e durante il movimento della copertura. In caso di errore, il pannello «Stato di CRaC» riporta l'avviso «Copertura specchio: errore».
+
+---
+
 ## Tende
 
 Il pannello Tende consente di attivare o disattivare le tende antivento/paraluce
@@ -60,5 +70,5 @@ Il pannello Tende consente di attivare o disattivare le tende antivento/paraluce
 - **Attiva** — le tende sono disattivate, premere per avviarle. Le tende si posizioneranno automaticamente in base alla posizione corrente del telescopio e si aggiorneranno durante la sessione
 - **Disattiva** — le tende sono attive, premere per abbassarle e disattivarle
 
-Il pulsante è abilitato solo quando il tetto è aperto e il telescopio è connesso.
+Il pulsante è abilitato solo quando il tetto è aperto e il telescopio è connesso. Inoltre, il movimento verso l'apertura è rifiutato quando le condizioni esterne sono pericolose (meteo o UPS critici o non leggibili): disattivare le tende è invece sempre permesso.
 
