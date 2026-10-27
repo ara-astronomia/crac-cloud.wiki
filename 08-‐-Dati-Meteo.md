@@ -4,7 +4,7 @@
 
 La sezione Dati Meteo visualizza le condizioni meteorologiche rilevate dalla stazione meteo dell'osservatorio. I dati vengono aggiornati ogni 60 secondi.
 
-<img width="1123" height="218" alt="CRAC_Cloud_Stato_Meteo" src="https://github.com/user-attachments/assets/770cd150-37f3-43d8-b0e1-8754e8982546" />
+<img width="1384" height="332" alt="CRAC_Cloud" src="immagini/CRAC_Cloud_Dati_Meteo.png" />
 
 ---
 
