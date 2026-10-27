@@ -43,7 +43,7 @@ Si è verificato un problema durante il movimento del tetto. Le cause più comun
 
 ## Pannello Telescopio
 
-**Lost**
+**INDIGO OFF**
 Il sistema ha perso la comunicazione con la montatura durante una sessione attiva. Verificare la connessione di rete tra il server e il software di controllo del telescopio (Indigo). Potrebbe essere necessario disconnettere e riconnettere il telescopio.
 
 **Errore**
@@ -60,7 +60,7 @@ La mappa del campo e il grafico Airmass non vengono generati se il telescopio no
 
 ## Airmass
 
-**High Airmass**
+**HIGH Airmass**
 Il valore di Airmass supera la soglia di 4, corrispondente ad un'altitudine molto bassa sull'orizzonte. Le condizioni di osservazione non sono ottimali. Attendere che l'oggetto salga di quota o puntare un oggetto diverso.
 
 ---

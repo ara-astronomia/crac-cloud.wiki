@@ -36,11 +36,15 @@ Sotto la grafica sono riportate quattro etichette:
 
 ## Stati possibili delle tende
 
-- **Chiusa** — la tenda è in posizione abbassata
-- **Aperta** — la tenda è in posizione di massima apertura
-- **In apertura** — la tenda è in movimento verso l'alto
-- **In chiusura** — la tenda è in movimento verso il basso
 - **Disattivata** — la tenda è disabilitata e non risponde ai comandi automatici
+- **Disattivazione** — la tenda si sta abbassando per la disattivazione
+- **Chiusa** — la tenda è in posizione abbassata
+- **Chiusura** — la tenda è in movimento verso il basso
+- **Ferma** — la tenda si è fermata durante il movimento
+- **Apertura** — la tenda è in movimento verso l'alto
+- **Aperta** — la tenda è in posizione di massima apertura
+- **Errore** — la tenda ha riportato un errore
+- **Pericolo** — la tenda si trova in una posizione di pericolo
 
 ---
 

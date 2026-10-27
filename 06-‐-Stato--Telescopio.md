@@ -40,12 +40,14 @@ Sotto le mappe sono riportate sei etichette:
 
 **Azimuth** — azimuth del telescopio in gradi, misurato da Nord in senso orario.
 
-**Airmass** — valore attuale della massa d'aria attraversata. Per valori superiori a 4, corrispondenti ad altitudini molto basse sull'orizzonte, viene visualizzato il messaggio **"High Airmass"** ad indicare che le condizioni di osservazione non sono ottimali.
+**Airmass** — valore attuale della massa d'aria attraversata. Per valori superiori a 4, corrispondenti ad altitudini molto basse sull'orizzonte, viene visualizzato il messaggio **"HIGH Airmass"** ad indicare che le condizioni di osservazione non sono ottimali.
 
 **Connessione** — stato corrente della connessione e della posizione del telescopio. I valori possibili sono:
 
+- **Disconnesso** — il telescopio non è connesso
+- **INDIGO OFF** — la comunicazione con la montatura è stata persa durante una sessione attiva
 - **In Sicurezza** — il telescopio è connesso e si trova ad un'altitudine inferiore alla soglia di sicurezza per la chiusura del tetto
-- **Est / Ovest / Nord-Est / Nord-Ovest / Sud-Est / Sud-Ovest** — indica il quadrante verso cui punta il telescopio
+- **Est / Ovest / NordEst / NordOvest / SudEst / SudOvest** — indica il quadrante verso cui punta il telescopio
 - **Parked** — il telescopio è in posizione di parcheggio
 - **Flatter** — il telescopio è in posizione di acquisizione flat
 
