@@ -17,7 +17,11 @@ Attivare lo switch **Telescopio** nel pannello Alimentatori & Luci. Questo forni
 Attivare lo switch **Dispositivi** nel pannello Alimentatori & Luci. Questo fornisce alimentazione alla camera e agli altri dispositivi collegati. Verificare che il led di stato diventi verde ("Acceso").
 
 **3. Connessione al Telescopio**
-Premere il pulsante **Connetti** nel pannello Telescopio. Il sistema stabilisce la connessione con il software di controllo della montatura (Indigo). Attendere che il bottone della connessione diventi verde e le etichette mostrino lo stato della connessione del telescopio e la posizione corrente del telescopio.
+Prima di usare il pulsante di CRaC, collegare la montatura dal pannello di controllo Indigo: aprire la scheda della montatura e attivare l'opzione **Connected** della proprietà CONNECTION.
+
+<img width="960" alt="Indigo" src="immagini/INDIGO_Connessione_Telescopio.png" />
+
+Premere quindi il pulsante **Connetti** nel pannello Telescopio. Il sistema stabilisce la connessione con il software di controllo della montatura (Indigo). Attendere che il bottone della connessione diventi verde e le etichette mostrino lo stato della connessione del telescopio e la posizione corrente del telescopio.
 
 **4. Apertura del Tetto**
 Premere il pulsante **Apri** nel pannello Tetto. Attendere che il tetto raggiunga la posizione completamente aperta prima di procedere. Durante il movimento il pulsante risulterà disabilitato.
